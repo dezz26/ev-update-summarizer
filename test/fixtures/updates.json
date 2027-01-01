@@ -1,0 +1,95 @@
+[
+  {
+    "slug": "tesla-2026-44-25-16",
+    "link": "https://plugstatus.com/software/tesla/2026-44-25-16/",
+    "title": {
+      "rendered": "Tesla FSD v15.2.1 (2026.44.25.16)"
+    },
+    "meta": {
+      "ps_version": "2026.44.25.16",
+      "ps_release_date": "2026-12-30",
+      "ps_summary": "FSD (Supervised) v15.2.1 began reaching Early Access cars with Hardware 4 on December 30. Tesla says it improves speed handling and parking, but the published notes match v15.2.",
+      "ps_features": "FSD (Supervised) v15.2.1 | Point release that the head of FSD engineering says improves speed handling, mainly on the Model Y L, and parking.\nEarly Access first | The first wave is limited to Early Access testers with Hardware 4 cars.\nRelease notes unchanged | The published notes match v15.2 and do not list what is new in this build.\nTap to Go | Carried over from v15.2: tap a place in Reality View and the car parks there, pulls over or drives out of a garage at low speed.\nGrok controls | Carried over from v15.2: ask Grok to start Self-Driving, change the speed profile or change the route."
+    },
+    "_embedded": {
+      "wp:term": [
+        [
+          {
+            "taxonomy": "ps_brand",
+            "name": "Tesla",
+            "slug": "tesla"
+          }
+        ],
+        [
+          {
+            "taxonomy": "ps_software_kind",
+            "name": "Self-Driving Updates",
+            "slug": "self-driving"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "nio-cedar-2-0-0",
+    "link": "https://plugstatus.com/software/nio/cedar-2-0-0/",
+    "title": {
+      "rendered": "NIO Cedar 2.0.0"
+    },
+    "meta": {
+      "ps_version": "Cedar 2.0.0",
+      "ps_release_date": "2026-12-28",
+      "ps_summary": "System update for the NIO ET9, ES9 and new ES8 in China with more than 90 new or changed features. It brings NWM 3.0 driver assistance and is the first release with the NOMI Intelligence 4.0 voice assistant.",
+      "ps_features": "NWM 3.0 driver assistance | Third version of NIO's world model. NIO says it needs 40% fewer driver interventions than the version before it.\nFaster reactions | NIO says the delay between a decision and the car acting on it is 54% lower than with NWM 2.5.\nNOMI Intelligence 4.0 | New in-car assistant that can plan and carry out tasks using the car's own functions. Cedar is the first system to get it.\nApps and connected services | Updates to in-car apps and device connections."
+    },
+    "_embedded": {
+      "wp:term": [
+        [
+          {
+            "taxonomy": "ps_brand",
+            "name": "NIO",
+            "slug": "nio"
+          }
+        ],
+        [
+          {
+            "taxonomy": "ps_software_kind",
+            "name": "Car Updates",
+            "slug": "car"
+          }
+        ]
+      ]
+    }
+  },
+  {
+    "slug": "tesla-4-64-0",
+    "link": "https://plugstatus.com/software/tesla/4-64-0/",
+    "title": {
+      "rendered": "Tesla 4.64.0"
+    },
+    "meta": {
+      "ps_version": "4.64.0",
+      "ps_release_date": "2026-12-19",
+      "ps_summary": "Tesla app 4.64.0 adds support for the Cybercab in the main Tesla app, along with a phone gamepad for Tesla Arcade, the 2026 Passport and Recharged recaps, and sign-in for some streaming services.",
+      "ps_features": "Cybercab support | The main Tesla app now lists Cybercab support in its release notes. Tesla has not said which owner controls are switched on.\nTesla Arcade gamepad controller | Use your phone as a controller for games in Tesla Arcade.\nTesla 2026 Passport and Recharged | Year-in-review recaps for the car and for home energy products.\nStreaming media sign-in | Log in to select streaming services, then search and play from the app."
+    },
+    "_embedded": {
+      "wp:term": [
+        [
+          {
+            "taxonomy": "ps_brand",
+            "name": "Tesla",
+            "slug": "tesla"
+          }
+        ],
+        [
+          {
+            "taxonomy": "ps_software_kind",
+            "name": "App Updates",
+            "slug": "app"
+          }
+        ]
+      ]
+    }
+  }
+]
